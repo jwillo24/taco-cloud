@@ -8,7 +8,10 @@
 
 <body>
 <h1>Design your taco!</h1>
-<img th:src="@{/images/TacoCloud.jpg}" width="700"/>
+<img th:src="@{/images/TacoCloud.jpg}" width="500"/>
+<figcaption>
+    Photo by <a href="https://www.pexels.com/photo/different-kinds-of-tacos-18354016/">Stephen Leonardi</a> via Pexel
+</figcaption>
 
 <form method="POST" th:object="${taco}">
     <div class="grid">
